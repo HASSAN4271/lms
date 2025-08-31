@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="shortcut icon" href="user icon.jpg" type="image/x-icon" />
+    <link rel="stylesheet" href="lms.css" />
+    <title>User Information</title>
+  </head>
+  <body>
+    <main>
+      <div class="bigbox">
+        <div class="box">
+          <div class="icon">
+            <i class="fa-solid fa-user user"></i>
+          </div>
+          <div class="one">
+            <div class="name">
+              <p>Full Name</p>
+              <input type="text" name="" id="nam" />
+            </div>
+            <div class="email">
+              <p>Email</p>
+              <input type="email" name="" id="em" required />
+            </div>
+          </div>
+          <div class="two">
+            <div class="phone">
+              <p>Phone No.</p>
+              <input type="number" name="" id="tel" />
+            </div>
+            <div class="country">
+              <select name="country" id="con">
+                <option value="pak">Pakistan</option>
+                <option value="US">USA</option>
+                <option value="IN">India</option>
+                <option value="Tur">Turkey</option>
+                <option value="Mal">Malaysia</option>
+                <option value="UAE">United Arab Emirates</option>
+                <option value="Rus">Russia</option>
+              </select>
+            </div>
+          </div>
+          <div class="three">
+            <div class="deg">
+              <p>Faculty</p>
+              <input type="text" name="" id="degree" />
+            </div>
+            <div class="sem">
+              <p>Semester</p>
+              <input type="text" name="" id="semester" />
+            </div>
+          </div>
+          <div class="four">
+            <div class="AG">
+              <p>Student Id</p>
+              <input type="text" name="" id="std" />
+            </div>
+            <div class="password">
+              <p>Password</p>
+              <input type="password" name="" id="pass" />
+            </div>
+          </div>
+          <div class="savebtn">
+            <button class="savbtn">Save</button>
+          </div>
+          <div class="msg opacity">
+            <i class="fa-regular fa-circle-check tick"></i>
+            <p>Your Information has been saved Successfully</p>
+          </div>
+        </div>
+      </div>
+      <div class="bbooxx">
+        <div class="output-box">
+          <h1>Student Information</h1>
+          <div class="upper">
+            <div class="name-div">
+              Student Name :
+              <div class="name-output"></div>
+            </div>
+            <div class="email-div">
+              Student Email :
+              <div class="email-output"></div>
+            </div>
+            <div class="phone-div">
+              Student Contact :
+              <div class="phone-output"></div>
+            </div>
+            <div class="country-div">
+              Student country :
+              <div class="country-output"></div>
+            </div>
+          </div>
+          <div class="lower">
+            <div class="degree-div">
+              Student Degree :
+              <div class="degree-output"></div>
+            </div>
+            <div class="sem-div">
+              Student Semester :
+              <div class="sem-output"></div>
+            </div>
+            <div class="id-div">
+              Student ID :
+              <div class="id-output"></div>
+            </div>
+            <div class="pass-div">
+              Student Password :
+              <div class="pass-output"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="lms.js"></script>
+  </body>
+</html>
